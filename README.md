@@ -22,20 +22,23 @@ server) and **skills** that teach Claude how to run each business task the Bi-wa
 
 | Skill | For example |
 |---|---|
-| `invoice-reminder` | « Relance la facture F-118 de M. Dupont, 240 €, échue le 15 novembre » |
+| `invoice-reminder` | “Remind Mr Dupont about invoice F-118, 240 €, due on 15 November” |
 | `quote-approval` | “Send quote D-042 to Garage Martin and ask them to accept it” |
-| `service-confirmation` | « Rappelle à Mme Leroy notre visio de demain 10 h, avec un bouton agenda » |
+| `service-confirmation` | “Remind Mrs Leroy of our video call tomorrow at 10, with an add-to-calendar button” |
 | `service-completion` | “Thank today's customers and ask if everything went well” |
-| `order-ready` | « Préviens M. Petit que sa moto est prête » |
-| `document-request` | « Réclame l'attestation d'assurance au dossier 2026-118 » |
+| `order-ready` | “Tell Mr Petit that his motorbike is ready” |
+| `document-request` | “Ask for the insurance certificate missing from file 2026-118” |
 | `change-notice` | “Tell my customers about our new opening hours” |
-| `incident-notice` | « Je suis malade : préviens les rendez-vous de demain » |
+| `incident-notice` | “I'm ill: warn tomorrow's appointments” |
 | `campaign-preparation` | “Prepare the December promotion for the Clients group” |
-| `event-invitation` | « Invite le groupe VIP à nos portes ouvertes du 13 décembre » |
+| `event-invitation` | “Invite the VIP group to our open day on 13 December” |
 | `review-request` | “Ask this week's customers for a Google review” |
-| `send-report` | « Où en sont les réponses aux factures relancées ? » |
+| `send-report` | “Where are we with the answers to the invoice reminders?” |
 | `no-reply-follow-up` | “Remind those who did not answer the quote” |
 | `bi-way` | “What can Bi-way do?” — the rules every message follows |
+
+Ask in English or in French: Claude answers in your language, and writes the messages in your
+customers' language.
 
 Every message offers a way to answer: reply buttons whose follow-up is written in advance, or a clear
 invitation to reply. Nothing is sent before you approve a simulation that shows the number of
@@ -72,7 +75,7 @@ You can disconnect Claude at any time in Bi-way, Settings › Security.
   deletions, and none of the financial records Bi-way holds (invoices, payments, contracts, prices).
 - What the tools return goes to Anthropic with the conversation. Before any contact data, the
   connector asks you, once per conversation, whether names may be shared; otherwise Claude works in
-  **masked mode** (« Contact n° 11 », masked phone numbers) and messages are personalised by Bi-way
+  **masked mode** (“Contact n° 11”, masked phone numbers) and messages are personalised by Bi-way
   when sending. Accounts that see every company record of the platform always stay masked.
 - Claude never receives lists of people or exports: searches start from what you name and return 5
   results at most; appointments are counted; answers come back per reference, without names.
