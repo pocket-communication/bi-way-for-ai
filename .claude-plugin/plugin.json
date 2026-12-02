@@ -1,0 +1,27 @@
+{
+  "name": "bi-way",
+  "displayName": "Bi-way",
+  "version": "0.1.0",
+  "description": "Send SMS, RCS and email messages with reply buttons to your own customers through Bi-way: invoice and quote reminders, service and appointment notices, campaigns, and the answers that come back.",
+  "author": {
+    "name": "Pocket Communication",
+    "url": "https://www.bi-way.fr/"
+  },
+  "homepage": "https://www.bi-way.fr/",
+  "repository": "https://github.com/pocket-communication/bi-way-for-claude",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.bi-way.fr/politique-de-confidentialite/",
+  "termsOfServiceUrl": "https://www.bi-way.fr/cgu/",
+  "keywords": [
+    "sms",
+    "rcs",
+    "email",
+    "messaging",
+    "reminders",
+    "invoices",
+    "quotes",
+    "appointments",
+    "campaigns",
+    "france"
+  ]
+}

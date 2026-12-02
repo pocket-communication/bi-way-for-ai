@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bi-way": {
+      "type": "http",
+      "url": "https://mcp.bi-way.fr/mcp"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "pocket-communication",
+  "owner": {
+    "name": "Pocket Communication"
+  },
+  "description": "Plugins by Pocket Communication, the company behind Bi-way.",
+  "plugins": [
+    {
+      "name": "bi-way",
+      "source": "./",
+      "description": "Send SMS, RCS and email messages with reply buttons to your own customers through Bi-way."
+    }
+  ]
+}
