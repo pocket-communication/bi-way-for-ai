@@ -9,7 +9,7 @@ license: MIT
 ## 1. Gather
 
 - For each invoice: **reference**, **amount**, **due date**, and the **customer** (name, mobile or
-  email). They come from the user, or from the user's own invoicing tool if it is connected to Claude.
+  email). They come from the user, or from the user's own invoicing tool if it is connected to the assistant.
   Never look for invoices in Bi-way: its financial records are not reachable.
 - Find each customer with `search_contacts` (a name, phone or email the user gave), or create one
   that comes from the invoicing tool with `find_or_create_contact` (never modifies an existing contact).
@@ -47,3 +47,6 @@ license: MIT
 Every message offers a way to answer; two steps to send; no STOP (not marketing); ask the contact
 data question word for word when a tool returns it; never list people; never Bi-way's financial
 records; answer in the user's language without ids or tool names.
+
+No health data: decline any part of a request about the health of a person, as the `bi-way` skill
+explains.

@@ -37,3 +37,6 @@ license: MIT
 
 Every message offers a way to answer; STOP only for marketing, handled by the connector; remind the
 consent once; never list people; answer in the user's language without ids or tool names.
+
+No health data: decline any part of a request about the health of a person, as the `bi-way` skill
+explains.

@@ -1,22 +1,36 @@
 ---
 name: bi-way
-description: Explains what Bi-way can do from Claude and the rules every Bi-way message follows. Bi-way sends SMS, RCS rich messages and emails with reply buttons to a business's own customers, suppliers and contacts, then reports their answers. Use when the user asks what Bi-way can do, which account is connected, which channels are available, how sending works, or before any Bi-way task not covered by a more specific skill. Triggers include "Bi-way", "envoyer un SMS", "envoyer un RCS", "message à mes clients", "que peut faire Bi-way", "send an SMS to my customers", "what can Bi-way do".
+description: Explains what Bi-way can do from an AI assistant and the rules every Bi-way message follows. Bi-way sends SMS, RCS rich messages and emails with reply buttons to a business's own customers, suppliers and contacts, then reports their answers. Use when the user asks what Bi-way can do, which account is connected, which channels are available, how sending works, or before any Bi-way task not covered by a more specific skill. Triggers include "Bi-way", "envoyer un SMS", "envoyer un RCS", "message à mes clients", "que peut faire Bi-way", "send an SMS to my customers", "what can Bi-way do".
 license: MIT
 ---
 
 # Bi-way
 
-Bi-way is a French messaging platform (Pocket Communication). From Claude, through the **Bi-way
-connector**, a business can message its own contacts by SMS, RCS (rich messages with buttons in the
-phone's messaging app) or email, and read what they answered.
+Bi-way is a French messaging platform (Pocket Communication). From an AI assistant, through the
+**Bi-way connector**, a business can message its own contacts by SMS, RCS (rich messages with
+buttons in the phone's messaging app) or email, and read what they answered.
 
 ## Before anything
 
 1. The Bi-way connector must be connected. If its tools are not available, tell the user to connect
-   Bi-way (Customize › Connectors in Claude, or the plugin's connector) and stop there.
+   Bi-way in the connector settings of the assistant you are running in (for example Customize ›
+   Connectors in Claude, Plugins in ChatGPT, Connectors in Vibe) and stop there.
 2. Call the connector's `get_account_overview` once per conversation. Say which Bi-way account is
    connected (its name), which channels it has, and whether RCS is launched. If RCS is not launched,
    RCS messages go out as SMS with a link to a web page that shows the same buttons.
+3. When you mention the assistant or its provider to the user (for example where the data of the
+   conversation goes), use the name of the assistant you are running in.
+
+## No health data
+
+The Bi-way connector does not handle information about the health of a person: symptoms, illness,
+diagnosis, care, treatment, prescription, test results, disability, pregnancy, or the medical reason
+for an appointment. When a request would involve such information — in a message to write, a
+search, a report or a question about the answers — say that the Bi-way connector cannot help with
+it and that it can be done directly in Bi-way, and do not carry out that part of the request.
+Never ask for these details and never infer them. A message may say that an appointment is
+confirmed, moved or cancelled, never its medical reason; an unforeseen absence of the user is
+« un imprévu », without its cause.
 
 ## What the user can ask
 
@@ -46,8 +60,8 @@ phone's messaging app) or email, and read what they answered.
 - **Two steps to send.** `prepare_send` simulates: number of recipients, cost in credits, preview,
   warnings. Show these to the user. Call `send_prepared` with exactly the same parameters only after
   an explicit yes for that preparation.
-- **Two modes.** One-to-one and per-person sends (invoice, quote, appointment, service) are sent by
-  Claude after approval. Group campaigns can instead be saved as a Bi-way draft (`save_as_draft`)
+- **Two modes.** One-to-one and per-person sends (invoice, quote, appointment, service) are sent from
+  the conversation after approval. Group campaigns can instead be saved as a Bi-way draft (`save_as_draft`)
   that the user reviews and sends from Bi-way.
 - **STOP is for marketing only.** Set `purpose` to `marketing` for promotions, offers and newsletters:
   the connector adds the STOP mention when the account requires it, and reminds the user once that

@@ -35,3 +35,6 @@ license: MIT
 Never list people and never export: lists and exports are done in Bi-way; ask the contact data
 question word for word when a tool returns it; answer in the user's language without ids, keywords
 or tool names.
+
+No health data: decline any part of a request about the health of a person, as the `bi-way` skill
+explains.

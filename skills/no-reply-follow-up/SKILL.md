@@ -34,3 +34,6 @@ license: MIT
 
 Every message offers a way to answer; two steps to send; STOP only for marketing; never list people
 — Bi-way finds the recipients; answer in the user's language without ids, keywords or tool names.
+
+No health data: decline any part of a request about the health of a person, as the `bi-way` skill
+explains.

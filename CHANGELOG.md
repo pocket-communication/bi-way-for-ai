@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0 — 2026-12-03
+
+- One plugin for several AI assistants: the repository becomes `bi-way-for-ai`, with the portable
+  Agent Plugins 1.0 manifest (`plugin.json` and `mcp.json` at the root) next to the Claude one.
+- Skills no longer name Claude: they speak of the assistant in use.
+- No health data: every skill declines the part of a request about the health of a person.
+- README: installation for Claude, ChatGPT, Codex and Mistral Vibe; logos removed (their HTML showed
+  as text in plugin viewers).
+
 ## 0.1.0 — 2026-12-02
 
 - First version: the Bi-way connector (`https://mcp.bi-way.fr/mcp`) and 14 skills — `bi-way`,

@@ -1,6 +1,6 @@
 ---
 name: incident-notice
-description: Warns customers quickly about an unforeseen event (lateness, absence, illness, breakdown, weather, cancellation) by RCS or SMS through Bi-way, with buttons to accept a new time, be called back or cancel. Use when today's or tomorrow's appointments, deliveries or visits are affected. Triggers include "prévenir d'un imprévu", "je suis en retard", "absence imprévue", "annuler les rendez-vous de demain", "panne", "warn customers", "running late", "cancel today's appointments".
+description: Warns customers quickly about an unforeseen event (lateness, unforeseen absence, breakdown, weather, cancellation) by RCS or SMS through Bi-way, with buttons to accept a new time, be called back or cancel. Use when today's or tomorrow's appointments, deliveries or visits are affected. Triggers include "prévenir d'un imprévu", "je suis en retard", "absence imprévue", "annuler les rendez-vous de demain", "panne", "warn customers", "running late", "cancel today's appointments".
 license: MIT
 ---
 
@@ -23,6 +23,7 @@ license: MIT
   - « Nouveau rendez-vous » → « Merci ! Nous vous rappelons pour fixer un nouveau créneau. »
   - « Être rappelé » → « Entendu, nous vous rappelons rapidement. »
   - « Annuler » → « C'est noté, votre rendez-vous est annulé. »
+- Never give a health reason, not even the user's own: « un imprévu » is enough.
 - Keep it short: SMS is often the fastest for today; RCS falls back to SMS where it cannot be shown.
 
 ## 3. Send
@@ -38,3 +39,6 @@ license: MIT
 Every message offers a way to answer; two steps to send; no STOP; ask the contact data question word
 for word when a tool returns it; never list people; answer in the user's language without ids or
 tool names.
+
+No health data: decline any part of a request about the health of a person, as the `bi-way` skill
+explains.

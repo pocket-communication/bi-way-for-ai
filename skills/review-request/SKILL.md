@@ -35,3 +35,6 @@ license: MIT
 Every message offers a way to answer; STOP only for marketing; ask the contact data question word for
 word when a tool returns it; never list people; answer in the user's language without ids or tool
 names.
+
+No health data: decline any part of a request about the health of a person, as the `bi-way` skill
+explains.
