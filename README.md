@@ -119,6 +119,9 @@ You can disconnect an assistant at any time in Bi-way, Settings › Security.
 
 ## Your data
 
+The [connector page](https://www.bi-way.fr/ai-connector/) on www.bi-way.fr (in French) lists every
+tool with its effect, what the connector refuses, and its privacy policy.
+
 - The assistant reaches Bi-way through the connector at `https://mcp.bi-way.fr/mcp`, with the rights
   of the Bi-way account you authorised (OAuth). Only messaging tools are open: no API keys, no
   settings, no deletions, and none of the financial records Bi-way holds (invoices, payments,
@@ -136,8 +139,9 @@ You can disconnect an assistant at any time in Bi-way, Settings › Security.
   assistant, and accounts of health professionals are not among them.
 - Marketing messages carry the STOP mention when your account requires it; you remain responsible for
   your recipients' consent.
-- Privacy policy: [www.bi-way.fr/politique-de-confidentialite](https://www.bi-way.fr/politique-de-confidentialite/) ·
-  Terms: [www.bi-way.fr/cgu](https://www.bi-way.fr/cgu/)
+- Privacy policy of the connector:
+  [www.bi-way.fr/ai-connector/#confidentialite](https://www.bi-way.fr/ai-connector/#confidentialite)
+  (in French) · Terms: [www.bi-way.fr/cgu](https://www.bi-way.fr/cgu/)
 
 ## Support
 
