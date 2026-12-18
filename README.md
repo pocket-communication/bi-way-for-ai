@@ -57,6 +57,14 @@ in to your Bi-way account and authorise the assistant.
 Customize › Plugins › Add › Add marketplace, enter `pocket-communication/bi-way-for-ai`, then
 install **Bi-way**. Open the plugin's Connectors tab and connect Bi-way.
 
+To add only the connector, without the skills, open
+[this link](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Bi-way&connectorUrl=https%3A%2F%2Fmcp.bi-way.fr%2Fmcp)
+while signed in to claude.ai: it opens the **Add custom connector** dialog with the name `Bi-way`
+and the URL `https://mcp.bi-way.fr/mcp` filled in. Check them, confirm, then connect Bi-way. On a
+Team or Enterprise plan, an Owner adds it for the whole organisation with
+[the admin link](https://claude.ai/admin-settings/connectors?modal=add-custom-connector&connectorName=Bi-way&connectorUrl=https%3A%2F%2Fmcp.bi-way.fr%2Fmcp).
+On the Free plan, Claude allows one custom connector.
+
 ### Claude Code
 
 ```
