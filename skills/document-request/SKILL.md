@@ -1,6 +1,6 @@
 ---
 name: document-request
-description: Asks a customer for a missing document (ID, certificate, signed form, photo, insurance, prescription) by RCS, SMS or email through Bi-way, with buttons to say it is sent, ask for more time or ask a question, and an optional upload link. Use when a file, signature or document is missing from a customer. Triggers include "réclamer un document", "il manque un justificatif", "demander une pièce", "relancer pour le document", "request a document", "missing paperwork", "ask the customer to send".
+description: Asks a customer for a missing document (ID, certificate, signed form, photo, insurance, proof of address) by RCS, SMS or email through Bi-way, with buttons to say it is sent, ask for more time or ask a question, and an optional upload link. Use when a file, signature or document is missing from a customer. Triggers include "réclamer un document", "il manque un justificatif", "demander une pièce", "relancer pour le document", "request a document", "missing paperwork", "ask the customer to send".
 license: MIT
 ---
 

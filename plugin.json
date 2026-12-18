@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "bi-way",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Send SMS, RCS and email messages with reply buttons to your own customers through Bi-way: invoice and quote reminders, service and appointment notices, campaigns, and the answers that come back.",
   "author": {
     "name": "Pocket Communication",
